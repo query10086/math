@@ -1,0 +1,162 @@
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.25rem 1rem 2.5rem;
+}
+
+.app h1 {
+  margin: 0 0 0.35rem;
+  font-size: 1.35rem;
+  font-weight: 650;
+}
+
+.subtitle {
+  margin: 0 0 1.25rem;
+  color: #5c5f66;
+  font-size: 0.9rem;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid #e1e4ea;
+  border-radius: 10px;
+  padding: 1rem 1rem 1.1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 1px 2px rgb(15 23 42 / 6%);
+}
+
+.panel h2 {
+  margin: 0 0 0.65rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #2f3238;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 0.75rem;
+}
+
+.toolbar button {
+  font: inherit;
+  font-size: 0.8rem;
+  padding: 0.35rem 0.55rem;
+  border-radius: 6px;
+  border: 1px solid #cfd4dc;
+  background: #f8f9fb;
+  color: #222;
+  cursor: pointer;
+}
+
+.toolbar button:hover {
+  background: #eef1f6;
+  border-color: #b8c0cc;
+}
+
+.toolbar button:active {
+  transform: translateY(1px);
+}
+
+.snippet-group {
+  margin-bottom: 0.85rem;
+}
+
+.snippet-group:last-child {
+  margin-bottom: 0;
+}
+
+.snippet-group h3 {
+  margin: 0 0 0.4rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #6b7280;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.actions .primary {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+  color: #fff;
+}
+
+.actions .primary:hover {
+  background: #1e40af;
+  border-color: #1e40af;
+}
+
+.actions .secondary {
+  background: #fff;
+}
+
+.actions button {
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 0.45rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #cfd4dc;
+  cursor: pointer;
+}
+
+.actions button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.status {
+  margin-top: 0.65rem;
+  font-size: 0.82rem;
+  min-height: 1.25rem;
+}
+
+.status.ok {
+  color: #166534;
+}
+
+.status.err {
+  color: #b91c1c;
+}
+
+math-field {
+  width: 100%;
+  min-height: 5.5rem;
+  font-size: 1.25rem;
+  padding: 0.5rem 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #d5dae2;
+  background: #fafbfc;
+}
+
+math-field:focus-within {
+  outline: 2px solid #93c5fd;
+  outline-offset: 1px;
+  border-color: #93c5fd;
+}
+
+.latex-preview {
+  margin-top: 0.65rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.78rem;
+  color: #374151;
+  white-space: pre-wrap;
+  word-break: break-all;
+  background: #f3f4f6;
+  border-radius: 6px;
+  padding: 0.5rem 0.55rem;
+  border: 1px solid #e5e7eb;
+}
+
+.latex-preview summary {
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
